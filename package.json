@@ -1,0 +1,23 @@
+{
+  "name": "nibay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight Mihomo / Nikki LAN monitoring dashboard",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit",
+    "check:motion": "! grep -nE 'transition:[^;]*(all|transform|translate|scale|rotate|opacity|filter)' src/styles/views.css"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.8.0",
+    "preact": "^10.29.0"
+  },
+  "devDependencies": {
+    "terser": "^5.51.4",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5"
+  }
+}
